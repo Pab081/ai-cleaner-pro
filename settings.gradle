@@ -1,0 +1,2 @@
+rootProject.name = "AI Cleaner Pro"
+include ':app'

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://android.com"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="20dp" android:background="#F5F7FA">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="AI Cleaner Pro" android:textSize="26sp" android:textStyle="bold"
+        android:textColor="#1A237E" android:gravity="center" android:layout_marginBottom="8dp" />
+    <TextView android:id="@+id/statusText" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="AI स्कैन के लिए बटन दबाएं"
+        android:textSize="15sp" android:gravity="center" android:layout_marginBottom="20dp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="16dp">
+        <Button android:id="@+id/btnScan" android:layout_width="0dp" android:layout_height="55dp"
+            android:layout_weight="1" android:text="🤖 AI Scan" android:backgroundTint="#1E88E5"
+            android:textColor="#FFFFFF" android:layout_marginEnd="8dp" />
+        <Button android:id="@+id/btnClean" android:layout_width="0dp" android:layout_height="55dp"
+            android:layout_weight="1" android:text="🧹 Clean Junk" android:backgroundTint="#E53935"
+            android:textColor="#FFFFFF" android:enabled="false" android:layout_marginStart="8dp" />
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="#FFFFFF" android:padding="12dp">
+        <TextView android:id="@+id/logText" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="AI रिपोर्ट यहाँ दिखेगी..." android:textSize="13sp" />
+    </ScrollView>
+</LinearLayout>
